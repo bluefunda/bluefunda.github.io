@@ -334,7 +334,7 @@ curl -fsSL https://raw.githubusercontent.com/bluefunda/abaper-mcp/main/install-c
       </a>
       <a class="card" href="https://github.com/bluefunda/bluefunda-ai">
         <p class="card-title">bluefunda-ai <span class="arrow">→</span></p>
-        <p class="card-desc">CLI for BlueFunda AI (<code>bai</code> binary) — TUI chat, agentic coding, models, MCP, billing. Also builds the <code>abaper</code> and <code>breq</code> CLIs.</p>
+        <p class="card-desc">CLI for BlueFunda AI (<code>bai</code> binary) — TUI chat, agentic coding, models, MCP, billing. Also builds the <code>abaper</code> CLI.</p>
         <div class="card-meta"><span class="tag">Go</span><span class="tag">Apache-2.0</span></div>
       </a>
       <a class="card" href="https://github.com/bluefunda/llmrouter">
@@ -363,34 +363,6 @@ go install github.com/bluefunda/bluefunda-ai/cmd/bai@latest</pre>
 <pre><span class="comment"># Authenticate via OAuth device flow, then start chatting</span>
 bai login
 bai chat start "Summarize last quarter's sales from SAP"</pre>
-    </div>
-  </section>
-
-  <section id="bluerequests">
-    <p class="eyebrow">Change &amp; Release Management</p>
-    <h2 class="section-title">BlueRequests</h2>
-    <p class="section-intro">Event-driven change and release management for SAP operations — manage transport requests, change orders, approvals, and release workflows from the command line or a TUI dashboard.</p>
-
-    <div class="grid">
-      <a class="card" href="https://github.com/bluefunda/bluefunda-ai/tree/main/breq">
-        <p class="card-title">breq <span class="arrow">→</span></p>
-        <p class="card-desc">CLI for BlueRequests change and release management (<code>breq</code> binary, built from bluefunda-ai; also <code>bai requests</code>) — TUI dashboard, CRs, events, approvals.</p>
-        <div class="card-meta"><span class="tag">Go</span><span class="tag">Apache-2.0</span></div>
-      </a>
-    </div>
-
-    <div class="install">
-      <h3>Quick Install</h3>
-<pre><span class="comment"># Homebrew (macOS/Linux)</span>
-brew tap bluefunda/tap
-brew install --cask breq</pre>
-<pre><span class="comment"># One-line installer</span>
-curl -fsSL https://raw.githubusercontent.com/bluefunda/bluefunda-ai/main/breq/install.sh | sh</pre>
-<pre><span class="comment"># Or install from source</span>
-go install github.com/bluefunda/bluefunda-ai/breq/cmd/breq@latest</pre>
-<pre><span class="comment"># Authenticate and open the TUI dashboard</span>
-breq login
-breq cr watch</pre>
     </div>
   </section>
 
