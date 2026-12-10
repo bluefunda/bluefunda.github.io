@@ -300,7 +300,7 @@
       </a>
       <a class="card" href="https://github.com/bluefunda/abaper-mcp">
         <p class="card-title">abaper-mcp <span class="arrow">→</span></p>
-        <p class="card-desc">MCP server for AI agent integration with SAP ABAP.</p>
+        <p class="card-desc">MCP server that connects Claude Code, Claude Desktop, Cursor and Windsurf to your SAP system over ADT.</p>
         <div class="card-meta"><span class="tag">Go</span><span class="tag">Apache-2.0</span></div>
       </a>
     </div>
@@ -316,6 +316,8 @@ brew install --cask abaper</pre>
 curl -fsSL https://bluefunda.com/abaper/install.sh | sh</pre>
 <pre><span class="comment"># Or install from source</span>
 go install github.com/bluefunda/bluefunda-ai/abaper/cmd/abaper@latest</pre>
+<pre><span class="comment"># Claude Code: installs abaper + abaper-mcp and registers the MCP server</span>
+curl -fsSL https://raw.githubusercontent.com/bluefunda/abaper-mcp/main/install-claude-code.sh | sh</pre>
     </div>
   </section>
 
@@ -338,6 +340,11 @@ go install github.com/bluefunda/bluefunda-ai/abaper/cmd/abaper@latest</pre>
       <a class="card" href="https://github.com/bluefunda/llmrouter">
         <p class="card-title">llmrouter <span class="arrow">→</span></p>
         <p class="card-desc">LLM router for model selection and request routing across providers.</p>
+        <div class="card-meta"><span class="tag">Go</span><span class="tag">Apache-2.0</span></div>
+      </a>
+      <a class="card" href="https://github.com/bluefunda/odata-mcp">
+        <p class="card-title">odata-mcp <span class="arrow">→</span></p>
+        <p class="card-desc">MCP server for any OData v2/v4 service — ask questions in natural language and get live data from SAP and other OData sources.</p>
         <div class="card-meta"><span class="tag">Go</span><span class="tag">Apache-2.0</span></div>
       </a>
       <a class="card" href="https://bluefunda.com/bluefunda-ai/">
@@ -403,10 +410,10 @@ breq cr watch</pre>
         <p class="card-desc">ABAP library for OData endpoint testing and assertions.</p>
         <div class="card-meta"><span class="tag">ABAP</span><span class="tag">MIT</span></div>
       </a>
-      <a class="card" href="https://github.com/bluefunda/xpro-free">
-        <p class="card-title">xpro-free <span class="arrow">→</span></p>
-        <p class="card-desc">XML processing toolchain — CLI, batch processor, file-watcher.</p>
-        <div class="card-meta"><span class="tag">Linux</span><span class="tag">deb/rpm</span></div>
+      <a class="card" href="https://github.com/bluefunda/xpro-oss">
+        <p class="card-title">xpro-oss <span class="arrow">→</span></p>
+        <p class="card-desc">Config-driven XML ingestion daemon — files in, PostgreSQL / Oracle / SAP HANA out. Pure Go, no CGO.</p>
+        <div class="card-meta"><span class="tag">Go</span><span class="tag">Apache-2.0</span></div>
       </a>
       <a class="card" href="https://github.com/bluefunda/homebrew-tap">
         <p class="card-title">homebrew-tap <span class="arrow">→</span></p>
